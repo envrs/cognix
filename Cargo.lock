@@ -1142,8 +1142,10 @@ dependencies = [
  "anyhow",
  "async-compat",
  "async-fs",
+ "base64 0.22.1",
  "bytes",
  "cfg-if",
+ "cognix_errors",
  "cognixui_core",
  "futures",
  "log",
@@ -3347,6 +3349,20 @@ dependencies = [
  "urlocator",
  "vec1",
  "vim",
+]
+
+[[package]]
+name = "cognix_errors"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "http 1.1.0",
+ "inventory",
+ "log",
+ "reqwest",
+ "sentry",
+ "tokio",
+ "websocket",
 ]
 
 [[package]]
@@ -6758,9 +6774,6 @@ dependencies = [
 [[package]]
 name = "handlebars"
 version = "0.0.0"
-dependencies = [
- "cognixui_core",
-]
 
 [[package]]
 name = "hash32"
